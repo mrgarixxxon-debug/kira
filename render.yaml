@@ -2,7 +2,7 @@ services:
   - type: web
     name: kira
     runtime: static
-    buildCommand: 'mkdir -p dist && cp index.html dist/index.html'
+    buildCommand: 'mkdir -p dist && cp index.html robots.txt dist/'
     staticPublishPath: ./dist
     autoDeployTrigger: commit
     headers:
