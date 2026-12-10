@@ -25,12 +25,13 @@ python3 -m http.server 8000
 3. Оставьте путь к Blueprint — `render.yaml`.
 4. Нажмите **Deploy Blueprint**.
 
-Render создаст статический сайт без сборки. После деплоя адрес будет вида `https://kira.onrender.com`.
+Render выполнит короткую команду сборки, которая скопирует `index.html` и `robots.txt` в папку `dist`, и опубликует её. После деплоя адрес будет вида `https://kira.onrender.com`.
 
 Каждый пуш в `main` автоматически запускает новый деплой.
 
 ## Структура
 
 - `index.html` — сама открытка.
+- `robots.txt` — разрешение на индексацию для поисковых систем.
 - `render.yaml` — конфигурация статического сайта для Render.
 - `prompt_for_kira_new_year.txt` — исходное техническое задание.
